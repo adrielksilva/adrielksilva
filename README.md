@@ -5,7 +5,6 @@ Estudante de **Cibersegurança e Segurança da Informação**, em formação pr�
 ## 🔭 No que estou trabalhando
 - Desafio de 6 meses: cibersegurança + segurança da informação + inglês, com portfólio de evidências
 - Laboratórios de Linux, redes e segurança web (somente ambientes autorizados)
-- 🎬 [Dramas Net](https://www.youtube.com/@DramasNetOficial) — novelas criadas com IA no YouTube e no Facebook
 
 ## 🛠️ Ferramentas e estudos
 - Linux Mint e terminal
